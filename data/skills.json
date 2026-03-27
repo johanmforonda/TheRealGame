@@ -1,0 +1,32 @@
+[
+    {
+        "id": 0,
+        "name": "body",
+        "xp": 0,
+        "level": 1
+    },
+    {
+        "id": 1,
+        "name": "study",
+        "xp": 0,
+        "level": 1
+    },
+    {
+        "id": 2,
+        "name": "social",
+        "xp": 0,
+        "level": 1
+    },
+    {
+        "id": 3,
+        "name": "mental",
+        "xp": 0,
+        "level": 1
+    },
+    {
+        "id": 4,
+        "name": "work",
+        "xp": 0,
+        "level": 1
+    }
+]
